@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @8118198Sharma
-- 👀 I’m interested in Game and App development (also singing)
+- 👀 I’m interested in Web and App development (also singing)
 - 🌱 I’m currently learning python
 - 💞️ I’m looking to collaborate on Whatsapp
 - 📫 My email: 8118198Sharma@gmail.com
